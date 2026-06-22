@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Generated output
+output/
+temp/
+logs/
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+
+# Model files (download separately)
+models/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets & Config
+.env
+*.key
+config.json
+!config.example.json
+
+# Runtime state
+progress.json

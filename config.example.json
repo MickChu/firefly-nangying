@@ -1,0 +1,15 @@
+{
+  "ai_api_key": "sk-your-api-key-here",
+  "ai_base_url": "https://api.deepseek.com",
+  "ai_model": "deepseek-chat",
+  "model_size": "base",
+  "output_dir": "output",
+  "output_format": "all",
+  "language": "auto",
+  "keep_audio": false,
+  "keep_video": false,
+  "verbose": false,
+  "enable_ai_extract": true,
+  "enable_timestamps": true,
+  "download_video": false
+}

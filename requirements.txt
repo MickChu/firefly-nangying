@@ -1,0 +1,14 @@
+# Core dependencies
+faster-whisper>=1.0.0
+yt-dlp>=2024.1.0
+openai>=1.0.0
+pydantic>=2.0.0
+requests>=2.31.0
+
+# YouTube subtitle (fast path, no download needed)
+youtube-transcript-api>=0.6.0
+
+# ffmpeg is required but installed separately (system package):
+#   Windows: winget install ffmpeg
+#   macOS:   brew install ffmpeg
+#   Linux:   apt install ffmpeg
